@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>ThinkCAP · Reading room</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="thinkcap-reader.css">
+<script defer src="thinkcap-reader.js"></script>
+</head>
+<body>
+<header><a href="thinkcap.html">← Project</a><strong>ThinkCAP</strong><button id="help">Shortcuts</button></header>
+<main>
+<section id="setup">
+<p class="eyebrow">Reading room &nbsp; / &nbsp; Web demo</p>
+<h1>Where would you<br><em>pause to question?</em></h1>
+<p>Take an AI answer one line at a time. Flag claims, leave a note and see where you went back for another look.</p>
+<div class="panel">
+<div class="row"><label for="source">Your reading text</label><button id="example">Load sample</button></div>
+<textarea id="source" rows="9" placeholder="Paste your own text here…" spellcheck="false" autocomplete="off"></textarea>
+<div class="row"><button id="clear">Clear text</button><small id="size"></small></div>
+<button id="start" class="primary">Start reading →</button>
+</div>
+<small>Ready with a fictional AI answer. Paste any plain text instead, up to 20,000 characters. No account or extension needed. Text and notes stay in this tab.</small>
+</section>
+<section id="reader" hidden>
+<div class="row"><span class="eyebrow" id="position" role="status"></span><button id="finish">Finish &amp; review →</button></div>
+<progress id="progress" aria-label="Current line"></progress>
+<div id="paper" tabindex="0" aria-label="Reading text. Click a line to move there."></div>
+<div class="toolbar">
+<div class="row"><button id="previous">↑ Back</button><button id="beam">Focus →</button><button class="primary" id="next">Next line</button></div>
+<div class="row"><button id="important">★ Important</button><button id="question">? Question</button><button id="memo">+ Memo</button></div>
+<p id="hint" role="status"></p>
+</div>
+</section>
+<section id="results" hidden>
+<p class="eyebrow">Reading room &nbsp; / &nbsp; Session review</p>
+<h1 tabindex="-1">Your reading trace</h1>
+<div class="row stats" id="metrics"></div>
+<h2>Marked passages &amp; notes</h2><div id="notes"></div>
+<h2>Highlight time</h2>
+<p>Each bar sums all visits to one line, including time spent typing a memo or looking away. The shading compares lines within this session. It can’t establish attention or comprehension.</p>
+<div id="heat"></div>
+<h2>Reading path</h2><p id="route"></p>
+<details><summary>Inspect session log · JSON</summary><small>Line indices start at zero. Times are in milliseconds. The log contains excerpts and saved notes.</small><pre id="json"></pre></details>
+<div class="row"><button id="again" class="primary">Choose text</button><button id="download">Save JSON ↓</button><button id="erase">Clear session</button></div>
+</section>
+</main>
+<dialog id="editor"><form method="dialog"><label for="note" id="caption">Memo</label><blockquote id="quote"></blockquote><textarea id="note" rows="4" maxlength="1500" autocomplete="off" placeholder="What would you like to check?" spellcheck="false"></textarea><div class="row"><button value="cancel" type="button" id="cancel">Cancel</button><button class="primary" id="save">Save memo</button></div></form></dialog>
+<dialog id="keys"><h2>Reading shortcuts</h2>
+<p>Use the original extension’s keys while the passage has focus, or tap the controls below the text.</p>
+<dl><dt>↑ / ←</dt><dd>Previous / next line</dd><dt>→</dt><dd>Advance the focus beam</dd><dt>Space</dt><dd>Mark as important</dd><dt>↓</dt><dd>Question a claim</dd><dt>Enter</dt><dd>Write a memo on a marked line</dd></dl>
+<p>Select the same mark twice to remove it. Existing notes stay in your review. Select any line to revisit it.</p>
+<button id="close" class="primary">Got it</button></dialog>
+</body></html>
