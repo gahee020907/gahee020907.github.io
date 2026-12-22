@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#dce5d7"/>
+<g transform="rotate(-5 310 240)">
+<rect x="75" y="77" width="460" height="343" rx="12" fill="#334930" opacity=".1"/>
+<rect x="68" y="67" width="460" height="343" rx="12" fill="#fffef9"/>
+<g font-family="Arial,sans-serif" fill="#344b38">
+<text x="103" y="122" font-size="22" font-weight="bold">ThinkCAP</text>
+<path stroke="#daded5" d="M103 145h379"/>
+<path stroke="#daded5" stroke-width="10" d="M105 183h350M105 211h282M105 300h312M105 330h172M105 360h205"/>
+<rect x="98" y="234" width="380" height="43" fill="#f7dfc8"/>
+<text x="106" y="263" font-size="24" font-family="Georgia,serif">They all understood more.</text>
+<circle cx="452" cy="255" r="15" fill="#ae502d"/><text x="445" y="263" fill="white" font-size="22">?</text>
+</g></g>
+<g transform="rotate(6 472 350)"><rect x="316" y="297" width="265" height="102" rx="8" fill="#45634e"/>
+<text x="340" y="333" font-family="Arial,sans-serif" fill="#cedecb" font-size="15" letter-spacing="2">MEMO</text><text x="340" y="370" font-family="Georgia,serif" font-style="italic" fill="white" font-size="24">Where’s the evidence?</text></g></svg>

@@ -27,11 +27,6 @@ tabs.forEach((tab, index) => {
     if (next !== undefined) { event.preventDefault(); selectThread(tabs[next], true); }
   });
 });
-function revealPrototype() {
-  if (location.hash === '#thinkcap') document.getElementById('thinkcap').open = true;
-}
-window.addEventListener('hashchange', revealPrototype);
-revealPrototype();
 const lensBackground = document.getElementById('lens-background');
 const lensMotion = document.querySelector('.lens-motion');
 const reducedLensMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
